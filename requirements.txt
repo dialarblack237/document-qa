@@ -1,0 +1,7 @@
+# Runtime
+numpy==2.5.5
+pypdf==7.2.0
+cryptography==50.0.2   # lets pypdf open AES-encrypted PDFs (empty user password)
+# Tests / sample generation
+pytest==9.2.0
+reportlab==5.1.2

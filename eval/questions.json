@@ -1,0 +1,192 @@
+{
+  "note": "Hand-written for the three FICTIONAL sample PDFs. 'page' is the 1-based page holding the answer. Some questions are deliberately paraphrased to show where lexical retrieval struggles.",
+  "in_scope": [
+    {
+      "q": "How many days of paid annual leave do full-time employees get?",
+      "file": "leave_policy.pdf",
+      "page": 1
+    },
+    {
+      "q": "How many unused leave days can be carried over to next year?",
+      "file": "leave_policy.pdf",
+      "page": 1
+    },
+    {
+      "q": "How far in advance must I request more than 5 consecutive days off?",
+      "file": "leave_policy.pdf",
+      "page": 1
+    },
+    {
+      "q": "Are public holidays deducted from annual leave?",
+      "file": "leave_policy.pdf",
+      "page": 1
+    },
+    {
+      "q": "When do I need a medical certificate for sick leave?",
+      "file": "leave_policy.pdf",
+      "page": 2
+    },
+    {
+      "q": "By what time must I tell my manager that I am sick?",
+      "file": "leave_policy.pdf",
+      "page": 2
+    },
+    {
+      "q": "Does unused sick leave get paid out?",
+      "file": "leave_policy.pdf",
+      "page": 2
+    },
+    {
+      "q": "How long is parental leave for the birth parent?",
+      "file": "leave_policy.pdf",
+      "page": 3
+    },
+    {
+      "q": "How many days of bereavement leave for an immediate family member?",
+      "file": "leave_policy.pdf",
+      "page": 3
+    },
+    {
+      "q": "Can I take unpaid leave after two years of service?",
+      "file": "leave_policy.pdf",
+      "page": 3
+    },
+    {
+      "q": "How many days per week can employees work remotely?",
+      "file": "leave_policy.pdf",
+      "page": 4
+    },
+    {
+      "q": "What is the yearly home-office stipend?",
+      "file": "leave_policy.pdf",
+      "page": 4
+    },
+    {
+      "q": "How far from the wall should the AirPure be placed?",
+      "file": "airpure_manual.pdf",
+      "page": 1
+    },
+    {
+      "q": "What is in the AirPure 300 box?",
+      "file": "airpure_manual.pdf",
+      "page": 1
+    },
+    {
+      "q": "What room size does the purifier cover?",
+      "file": "airpure_manual.pdf",
+      "page": 1
+    },
+    {
+      "q": "How do I pair the purifier with the app over Wi-Fi?",
+      "file": "airpure_manual.pdf",
+      "page": 2
+    },
+    {
+      "q": "How do I activate the child lock?",
+      "file": "airpure_manual.pdf",
+      "page": 2
+    },
+    {
+      "q": "How loud is sleep mode?",
+      "file": "airpure_manual.pdf",
+      "page": 2
+    },
+    {
+      "q": "How often should the HEPA filter be replaced?",
+      "file": "airpure_manual.pdf",
+      "page": 3
+    },
+    {
+      "q": "How do I clean the pre-filter mesh?",
+      "file": "airpure_manual.pdf",
+      "page": 3
+    },
+    {
+      "q": "What does error E2 mean?",
+      "file": "airpure_manual.pdf",
+      "page": 4
+    },
+    {
+      "q": "How do I restore factory settings?",
+      "file": "airpure_manual.pdf",
+      "page": 4
+    },
+    {
+      "q": "How long is the warranty on the AirPure?",
+      "file": "airpure_manual.pdf",
+      "page": 4
+    },
+    {
+      "q": "How much does standard shipping cost?",
+      "file": "shipping_faq.pdf",
+      "page": 1
+    },
+    {
+      "q": "Which orders ship for free?",
+      "file": "shipping_faq.pdf",
+      "page": 1
+    },
+    {
+      "q": "Who pays customs duties for orders outside the EU?",
+      "file": "shipping_faq.pdf",
+      "page": 1
+    },
+    {
+      "q": "What should I do if my parcel has not arrived after 10 business days?",
+      "file": "shipping_faq.pdf",
+      "page": 2
+    },
+    {
+      "q": "Within how many hours must I send photos of a damaged parcel?",
+      "file": "shipping_faq.pdf",
+      "page": 2
+    },
+    {
+      "q": "How many days do I have to return unused items?",
+      "file": "shipping_faq.pdf",
+      "page": 3
+    },
+    {
+      "q": "When are refunds issued after my return arrives?",
+      "file": "shipping_faq.pdf",
+      "page": 3
+    },
+    {
+      "q": "Can gift cards be refunded?",
+      "file": "shipping_faq.pdf",
+      "page": 3
+    },
+    {
+      "q": "How many weeks off does a new mother get?",
+      "file": "leave_policy.pdf",
+      "page": 3
+    },
+    {
+      "q": "How long can staff stay home with a newborn?",
+      "file": "leave_policy.pdf",
+      "page": 3
+    },
+    {
+      "q": "What do I do if the unit smells strange?",
+      "file": "airpure_manual.pdf",
+      "page": 4
+    },
+    {
+      "q": "What happens if my order is late?",
+      "file": "shipping_faq.pdf",
+      "page": 2
+    }
+  ],
+  "out_of_scope": [
+    "Who won the 2018 football World Cup?",
+    "What is the capital of Cameroon?",
+    "How do I bake sourdough bread?",
+    "What is the stock price of Tesla?",
+    "Explain how photosynthesis works.",
+    "Which programming language should I learn first?",
+    "What is the maximum speed of a cheetah?",
+    "How do I reset my router password?",
+    "What is the boiling point of mercury?",
+    "Who wrote the novel Don Quixote?"
+  ]
+}
